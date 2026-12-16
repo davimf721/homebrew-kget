@@ -1,8 +1,8 @@
 class Kget < Formula
   desc "Fast, modern download manager and Rust library — HTTP/HTTPS, FTP/SFTP, WebDAV, torrent, yt-dlp"
   homepage "https://github.com/davimf721/KGet"
-  url "https://github.com/davimf721/KGet/archive/refs/tags/v1.8.1.tar.gz"
-  sha256 "7df4789b16d9ace1cad325f8e3a9654f5c6d9780d0e87d02bd166dc2b078b920" # updated automatically by the Release workflow
+  url "https://github.com/davimf721/KGet/archive/refs/tags/v1.8.2.tar.gz"
+  sha256 "6315468571b2f651554e0b13a567e0f88c2ce72e3ae26e91078357fe9e0da828" # updated automatically by the Release workflow
   license "MIT"
   head "https://github.com/davimf721/KGet.git", branch: "main"
 
